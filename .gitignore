@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.build_venv/
+dist/
+build/
+*.spec
+*.zip
+*.mcemod.json
+mods-unpacked/
